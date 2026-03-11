@@ -1,0 +1,395 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.38,0:00:02.21,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:02.30,0:00:02.84,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:02.94,0:00:03.68,Default,,0,0,0,,&gt;&gt; ♪ I USED TO GO
+Dialogue: 0,0:00:03.77,0:00:04.51,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.60,0:00:05.72,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.82,0:00:07.10,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:07.19,0:00:08.72,Default,,0,0,0,,'CAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.82,0:00:10.64,Default,,0,0,0,,MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:10.74,0:00:11.44,Default,,0,0,0,,&gt;&gt; MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:11.54,0:00:13.43,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:13.52,0:00:14.10,Default,,0,0,0,,&gt;&gt; MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:14.19,0:00:14.73,Default,,0,0,0,,&gt;&gt; ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.83,0:00:15.47,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.57,0:00:16.24,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:16.34,0:00:17.14,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:17.23,0:00:17.77,Default,,0,0,0,,&gt;&gt; ADAM!
+Dialogue: 0,0:00:17.87,0:00:18.41,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:00:18.51,0:00:19.09,Default,,0,0,0,,I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:19.18,0:00:19.88,Default,,0,0,0,,&gt;&gt; OH, THAT'S OK, THEN.
+Dialogue: 0,0:00:19.98,0:00:21.48,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:21.58,0:00:22.28,Default,,0,0,0,,&gt;&gt; MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:22.38,0:00:24.20,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:24.30,0:00:25.07,Default,,0,0,0,,&gt;&gt; MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:25.16,0:00:26.92,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:27.01,0:00:27.94,Default,,0,0,0,,&gt;&gt; MONKEY, MONKEY, MONKEY!
+Dialogue: 0,0:00:28.04,0:00:32.64,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S A MONKEY ♪
+Dialogue: 0,0:00:40.89,0:00:44.66,Default,,0,0,0,,[BELL RINGS]
+Dialogue: 0,0:00:44.76,0:00:45.85,Default,,0,0,0,,&gt;&gt; MORNING, JAKE.
+Dialogue: 0,0:00:45.94,0:00:47.38,Default,,0,0,0,,WHAT'S NEW?
+Dialogue: 0,0:00:47.47,0:00:49.77,Default,,0,0,0,,&gt;&gt; NOTHING MUCH.
+Dialogue: 0,0:00:53.96,0:00:56.36,Default,,0,0,0,,&gt;&gt; JAKE, WHAT IS THAT?
+Dialogue: 0,0:00:56.46,0:00:57.45,Default,,0,0,0,,&gt;&gt; A PENCIL.
+Dialogue: 0,0:00:57.54,0:00:58.12,Default,,0,0,0,,DUH.
+Dialogue: 0,0:01:03.75,0:01:05.86,Default,,0,0,0,,AAH!
+Dialogue: 0,0:01:05.95,0:01:06.82,Default,,0,0,0,,&gt;&gt; DOESN'T THAT GET IN THE WAY
+Dialogue: 0,0:01:06.91,0:01:07.97,Default,,0,0,0,,WHEN YOU EAT?
+Dialogue: 0,0:01:08.06,0:01:09.91,Default,,0,0,0,,&gt;&gt; DOESN'T WHAT GET IN THE WAY?
+Dialogue: 0,0:01:10.01,0:01:11.13,Default,,0,0,0,,WHAT?
+Dialogue: 0,0:01:11.23,0:01:13.08,Default,,0,0,0,,&gt;&gt; OH, COME ON, JAKE!
+Dialogue: 0,0:01:13.18,0:01:16.57,Default,,0,0,0,,I'M TALKING ABOUT THAT MUSTACHE.
+Dialogue: 0,0:01:16.66,0:01:17.84,Default,,0,0,0,,&gt;&gt; OH, THAT.
+Dialogue: 0,0:01:17.94,0:01:18.80,Default,,0,0,0,,I WAS HOPING NO ONE WOULD
+Dialogue: 0,0:01:18.90,0:01:19.76,Default,,0,0,0,,NOTICE.
+Dialogue: 0,0:01:19.86,0:01:20.85,Default,,0,0,0,,&gt;&gt; WHERE'D YOU GET IT?
+Dialogue: 0,0:01:20.94,0:01:22.03,Default,,0,0,0,,&gt;&gt; I JUST WOKE UP, AND THERE IT
+Dialogue: 0,0:01:22.13,0:01:24.21,Default,,0,0,0,,WAS AS PLAIN AS THE MUSTACHE ON
+Dialogue: 0,0:01:24.30,0:01:25.42,Default,,0,0,0,,MY FACE.
+Dialogue: 0,0:01:25.52,0:01:27.25,Default,,0,0,0,,&gt;&gt; UH, YOU ACTUALLY GREW A
+Dialogue: 0,0:01:27.34,0:01:28.72,Default,,0,0,0,,MUSTACHE OVERNIGHT?
+Dialogue: 0,0:01:28.81,0:01:29.93,Default,,0,0,0,,&gt;&gt; I GUESS SO.
+Dialogue: 0,0:01:30.02,0:01:31.46,Default,,0,0,0,,BUT DON'T FALL IN LOVE WITH IT.
+Dialogue: 0,0:01:31.56,0:01:32.46,Default,,0,0,0,,I'M GONNA SHAVE IT OFF RIGHT
+Dialogue: 0,0:01:32.55,0:01:33.45,Default,,0,0,0,,AFTER SCHOOL.
+Dialogue: 0,0:01:33.54,0:01:34.44,Default,,0,0,0,,I JUST DIDN'T HAVE ANY RAZORS ON
+Dialogue: 0,0:01:34.53,0:01:35.78,Default,,0,0,0,,HAND THIS MORNING BECAUSE MY MOM
+Dialogue: 0,0:01:35.87,0:01:37.66,Default,,0,0,0,,USED 'EM ALL SHAVING HER BACK.
+Dialogue: 0,0:01:37.76,0:01:38.88,Default,,0,0,0,,&gt;&gt; OH, JAKE.
+Dialogue: 0,0:01:38.97,0:01:40.67,Default,,0,0,0,,YOU LOOK SO HANDSOME WITH THAT
+Dialogue: 0,0:01:40.76,0:01:42.65,Default,,0,0,0,,MUSTACHE!
+Dialogue: 0,0:01:42.75,0:01:44.00,Default,,0,0,0,,&gt;&gt; YES, YES!
+Dialogue: 0,0:01:44.09,0:01:45.72,Default,,0,0,0,,QUIEN ES MAS MACHO?
+Dialogue: 0,0:01:45.82,0:01:47.90,Default,,0,0,0,,YOU ARE, MY MONKEY FRIEND.
+Dialogue: 0,0:01:47.99,0:01:52.45,Default,,0,0,0,,&gt;&gt; HMM, MAYBE I SHOULD KEEP IT.
+Dialogue: 0,0:01:53.23,0:01:54.35,Default,,0,0,0,,WHAT DO YOU THINK, ADAM?
+Dialogue: 0,0:01:54.45,0:01:55.70,Default,,0,0,0,,&gt;&gt; UM...
+Dialogue: 0,0:01:55.85,0:01:57.32,Default,,0,0,0,,MM-MMM.
+Dialogue: 0,0:01:57.42,0:01:59.88,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:01:59.98,0:02:01.42,Default,,0,0,0,,OH.
+Dialogue: 0,0:02:01.51,0:02:03.11,Default,,0,0,0,,HMM.
+Dialogue: 0,0:02:03.21,0:02:04.52,Default,,0,0,0,,SORRY, KID, NOTHING YET.
+Dialogue: 0,0:02:04.61,0:02:05.41,Default,,0,0,0,,BUT KEEP TRYING.
+Dialogue: 0,0:02:05.51,0:02:07.01,Default,,0,0,0,,&gt;&gt; I'M NOT TRYING TO GROW A
+Dialogue: 0,0:02:07.11,0:02:09.09,Default,,0,0,0,,MUSTACHE, BUT YOU'VE GOT A TON
+Dialogue: 0,0:02:09.18,0:02:11.77,Default,,0,0,0,,OF LEFTOVER SOUP STUCK IN YOURS.
+Dialogue: 0,0:02:11.87,0:02:13.95,Default,,0,0,0,,&gt;&gt; WOW!
+Dialogue: 0,0:02:14.04,0:02:15.74,Default,,0,0,0,,SO YOU'RE SAYING IT'S BOTH
+Dialogue: 0,0:02:15.83,0:02:17.75,Default,,0,0,0,,PHYSICALLY APPEALING AND SERVES
+Dialogue: 0,0:02:17.85,0:02:21.75,Default,,0,0,0,,A PRACTICAL PURPOSE?
+Dialogue: 0,0:02:21.84,0:02:23.54,Default,,0,0,0,,AAH!
+Dialogue: 0,0:02:23.63,0:02:24.65,Default,,0,0,0,,THAT SETTLES IT.
+Dialogue: 0,0:02:24.75,0:02:27.47,Default,,0,0,0,,I'M KEEPING MY MUSTACHE.
+Dialogue: 0,0:02:27.57,0:02:29.20,Default,,0,0,0,,YOU KNOW, ADAM, MY WHOLE WORLD
+Dialogue: 0,0:02:29.29,0:02:30.63,Default,,0,0,0,,HAS CHANGED SINCE I EMBRACED THE
+Dialogue: 0,0:02:30.73,0:02:31.98,Default,,0,0,0,,MUSTACHE LIFESTYLE.
+Dialogue: 0,0:02:32.07,0:02:33.57,Default,,0,0,0,,&gt;&gt; THERE'S A LIFESTYLE?
+Dialogue: 0,0:02:33.67,0:02:34.98,Default,,0,0,0,,&gt;&gt; HAVE YOU SEEN JAKE'S FINE
+Dialogue: 0,0:02:35.08,0:02:36.23,Default,,0,0,0,,MUSTACHE?
+Dialogue: 0,0:02:36.32,0:02:38.49,Default,,0,0,0,,&gt;&gt; YEAH, IT'S MUSTACHE-TASTIC.
+Dialogue: 0,0:02:38.59,0:02:39.93,Default,,0,0,0,,&gt;&gt; LUCKY.
+Dialogue: 0,0:02:40.03,0:02:40.77,Default,,0,0,0,,&gt;&gt; SEE, ADAM?
+Dialogue: 0,0:02:40.86,0:02:42.04,Default,,0,0,0,,I'M ACTUALLY TAKEN SERIOUSLY
+Dialogue: 0,0:02:42.14,0:02:42.84,Default,,0,0,0,,NOW.
+Dialogue: 0,0:02:42.94,0:02:44.38,Default,,0,0,0,,NO LONGER AM I RELEGATED TO THE
+Dialogue: 0,0:02:44.48,0:02:46.08,Default,,0,0,0,,LIFE OF A DIMWITTED,
+Dialogue: 0,0:02:46.17,0:02:49.05,Default,,0,0,0,,GAP-TOOTHED, BUTT-OBSESSED,
+Dialogue: 0,0:02:49.14,0:02:50.90,Default,,0,0,0,,FUNNY FUN MONKEY GUY.
+Dialogue: 0,0:02:51.00,0:02:53.11,Default,,0,0,0,,I'M BEYOND COOL.
+Dialogue: 0,0:02:53.27,0:02:54.65,Default,,0,0,0,,&gt;&gt; UH, YEAH.
+Dialogue: 0,0:02:54.74,0:02:56.02,Default,,0,0,0,,THAT'S GREAT, JAKE.
+Dialogue: 0,0:02:56.11,0:02:57.80,Default,,0,0,0,,&gt;&gt; I UNDERSTAND YOUR JEALOUSY,
+Dialogue: 0,0:02:57.90,0:02:58.73,Default,,0,0,0,,AND I'M SYMPATHETIC TO YOUR
+Dialogue: 0,0:02:58.83,0:03:00.11,Default,,0,0,0,,ISSUES OF MALE FOLLICULAR
+Dialogue: 0,0:03:00.20,0:03:01.86,Default,,0,0,0,,INADEQUACY, SO THAT'S WHY I'M
+Dialogue: 0,0:03:01.96,0:03:03.75,Default,,0,0,0,,GONNA DO YOU A GREAT HONOR AND
+Dialogue: 0,0:03:03.85,0:03:05.71,Default,,0,0,0,,MAKE YOU THE KEEPER OF
+Dialogue: 0,0:03:05.80,0:03:07.78,Default,,0,0,0,,MY MUSTACHE COMB.
+Dialogue: 0,0:03:07.88,0:03:08.55,Default,,0,0,0,,&gt;&gt; HUH?
+Dialogue: 0,0:03:08.64,0:03:09.34,Default,,0,0,0,,&gt;&gt; EVERY GUY WITH A MUSTACHE HAS
+Dialogue: 0,0:03:09.44,0:03:10.50,Default,,0,0,0,,A COMB KEEPER.
+Dialogue: 0,0:03:10.59,0:03:12.03,Default,,0,0,0,,IT'S IN ALL THE MUSTACHE BOOKS.
+Dialogue: 0,0:03:12.13,0:03:13.57,Default,,0,0,0,,&gt;&gt; THERE ARE MUSTACHE BOOKS?
+Dialogue: 0,0:03:13.66,0:03:14.91,Default,,0,0,0,,&gt;&gt; WELL, OF COURSE.
+Dialogue: 0,0:03:15.01,0:03:15.90,Default,,0,0,0,,READ 'EM AND WEEP.
+Dialogue: 0,0:03:16.00,0:03:16.80,Default,,0,0,0,,LET'S SEE.
+Dialogue: 0,0:03:16.89,0:03:20.02,Default,,0,0,0,,WE GOT BRAMBLE, HANDLEBAR, WAXED
+Dialogue: 0,0:03:20.12,0:03:22.87,Default,,0,0,0,,CURLICUE, POSTAGE STAMP, PENCIL
+Dialogue: 0,0:03:22.97,0:03:25.34,Default,,0,0,0,,THIN, AND WISPY WISP.
+Dialogue: 0,0:03:25.43,0:03:27.44,Default,,0,0,0,,&gt;&gt; I HAD TO ASK.
+Dialogue: 0,0:03:27.54,0:03:29.04,Default,,0,0,0,,&gt;&gt; DID I ALSO MENTION THAT MY
+Dialogue: 0,0:03:29.14,0:03:30.55,Default,,0,0,0,,MUSTACHE HAS GIVEN ME A
+Dialogue: 0,0:03:30.64,0:03:32.24,Default,,0,0,0,,MASTERFUL ABILITY WITH
+Dialogue: 0,0:03:32.33,0:03:33.48,Default,,0,0,0,,NUN-CHUCKS?!
+Dialogue: 0,0:03:33.58,0:03:34.70,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:03:34.79,0:03:36.04,Default,,0,0,0,,YO!
+Dialogue: 0,0:03:36.14,0:03:37.48,Default,,0,0,0,,&gt;&gt; JAKE, WATCH OUT WITH THOSE
+Dialogue: 0,0:03:37.58,0:03:38.44,Default,,0,0,0,,THINGS!
+Dialogue: 0,0:03:38.53,0:03:40.13,Default,,0,0,0,,&gt;&gt; KAMIKAZE!
+Dialogue: 0,0:03:40.23,0:03:41.35,Default,,0,0,0,,OW!
+Dialogue: 0,0:03:41.44,0:03:43.46,Default,,0,0,0,,&gt;&gt; SPIDERMONKEY.
+Dialogue: 0,0:03:43.55,0:03:45.02,Default,,0,0,0,,IS THIS YOUR NUN-CHUCK?
+Dialogue: 0,0:03:45.12,0:03:47.17,Default,,0,0,0,,&gt;&gt; YEAH, WHAT ABOUT IT?
+Dialogue: 0,0:03:47.26,0:03:48.48,Default,,0,0,0,,&gt;&gt; [GASPS]
+Dialogue: 0,0:03:48.57,0:03:50.46,Default,,0,0,0,,OH, UH, SORRY, JAKE.
+Dialogue: 0,0:03:50.55,0:03:51.83,Default,,0,0,0,,I--I DIDN'T REALIZE YOU'VE GROWN
+Dialogue: 0,0:03:51.93,0:03:53.05,Default,,0,0,0,,A MUSTACHE.
+Dialogue: 0,0:03:53.14,0:03:55.19,Default,,0,0,0,,AND SUCH A FINE FULL MUSTACHE IT
+Dialogue: 0,0:03:55.29,0:03:56.15,Default,,0,0,0,,IS, TOO.
+Dialogue: 0,0:03:56.24,0:03:59.15,Default,,0,0,0,,SO MUCH THICKER THAN MINE.
+Dialogue: 0,0:03:59.25,0:04:00.91,Default,,0,0,0,,WELL, UH...
+Dialogue: 0,0:04:01.01,0:04:03.31,Default,,0,0,0,,I--I BETTER BE GOING.
+Dialogue: 0,0:04:03.41,0:04:06.26,Default,,0,0,0,,HERE'S YOUR NUN-CHUCK, SIR.
+Dialogue: 0,0:04:06.35,0:04:08.24,Default,,0,0,0,,&gt;&gt; OH, WAHOO.
+Dialogue: 0,0:04:08.33,0:04:09.19,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:04:09.29,0:04:11.34,Default,,0,0,0,,QUETZALCOATL!
+Dialogue: 0,0:04:11.43,0:04:12.33,Default,,0,0,0,,SO, COMB KEEPER.
+Dialogue: 0,0:04:12.42,0:04:13.35,Default,,0,0,0,,CAN I GIVE YOU A LIFT HOME?
+Dialogue: 0,0:04:13.44,0:04:14.56,Default,,0,0,0,,&gt;&gt; A LIFT HOME?
+Dialogue: 0,0:04:14.66,0:04:15.49,Default,,0,0,0,,IN WHAT?
+Dialogue: 0,0:04:15.59,0:04:17.89,Default,,0,0,0,,&gt;&gt; CHECK IT OUT.
+Dialogue: 0,0:04:22.71,0:04:24.28,Default,,0,0,0,,&gt;&gt; JAKE, WHAT ARE YOU DOING?!
+Dialogue: 0,0:04:24.38,0:04:25.85,Default,,0,0,0,,YOU'RE NOT ALLOWED TO DRIVE.
+Dialogue: 0,0:04:25.94,0:04:26.84,Default,,0,0,0,,&gt;&gt; WELL, NO.
+Dialogue: 0,0:04:26.93,0:04:27.92,Default,,0,0,0,,NOT UNLESS YOU PUT ON YOUR
+Dialogue: 0,0:04:28.02,0:04:29.32,Default,,0,0,0,,SEATBELT.
+Dialogue: 0,0:04:34.99,0:04:36.72,Default,,0,0,0,,[CAR HORN PLAYS "DIXIE"]
+Dialogue: 0,0:04:36.81,0:04:38.50,Default,,0,0,0,,&gt;&gt; YOU'RE NOT OLD ENOUGH TO HAVE
+Dialogue: 0,0:04:38.60,0:04:39.66,Default,,0,0,0,,A LICENSE.
+Dialogue: 0,0:04:39.75,0:04:41.48,Default,,0,0,0,,&gt;&gt; I'M ALSO A MONKEY, AND
+Dialogue: 0,0:04:41.57,0:04:42.40,Default,,0,0,0,,THERE'S NOTHING IN THE VEHICLE
+Dialogue: 0,0:04:42.50,0:04:44.20,Default,,0,0,0,,CODE THAT SPECIFICALLY PROHIBITS
+Dialogue: 0,0:04:44.29,0:04:45.57,Default,,0,0,0,,MONKEYS OF ANY AGE FROM DRIVING
+Dialogue: 0,0:04:45.67,0:04:46.63,Default,,0,0,0,,CARS.
+Dialogue: 0,0:04:46.72,0:04:47.68,Default,,0,0,0,,&gt;&gt; WHERE DID YOU GET THIS CAR,
+Dialogue: 0,0:04:47.78,0:04:48.68,Default,,0,0,0,,ANYWAY?
+Dialogue: 0,0:04:48.83,0:04:49.60,Default,,0,0,0,,&gt;&gt; IF YOU WERE IN THE MUSTACHE
+Dialogue: 0,0:04:49.70,0:04:50.92,Default,,0,0,0,,LODGE, I COULD TELL YOU, BUT
+Dialogue: 0,0:04:51.01,0:04:52.39,Default,,0,0,0,,YOU'RE NOT, SO I CAN'T.
+Dialogue: 0,0:04:52.48,0:04:54.05,Default,,0,0,0,,&gt;&gt; THERE'S A MUSTACHE LODGE?
+Dialogue: 0,0:04:54.14,0:04:55.55,Default,,0,0,0,,&gt;&gt; OH, ADAM.
+Dialogue: 0,0:04:55.64,0:04:56.98,Default,,0,0,0,,[SIREN]
+Dialogue: 0,0:04:57.08,0:04:58.71,Default,,0,0,0,,&gt;&gt; OH, MAN!
+Dialogue: 0,0:04:58.81,0:05:03.27,Default,,0,0,0,,JAKE, WE'RE IN SO MUCH TROUBLE!
+Dialogue: 0,0:05:05.68,0:05:07.09,Default,,0,0,0,,&gt;&gt; UH, WHAT SEEMS TO BE THE
+Dialogue: 0,0:05:07.18,0:05:08.33,Default,,0,0,0,,PROBLEM, OSSIFER?
+Dialogue: 0,0:05:08.43,0:05:09.68,Default,,0,0,0,,&gt;&gt; JUST WANTED TO COMPLIMENT YOU
+Dialogue: 0,0:05:09.77,0:05:11.88,Default,,0,0,0,,ON THAT SWEET MUSTACHE.
+Dialogue: 0,0:05:11.98,0:05:13.29,Default,,0,0,0,,HA HA HA HA.
+Dialogue: 0,0:05:13.38,0:05:14.50,Default,,0,0,0,,&gt;&gt; HA HA HA HA.
+Dialogue: 0,0:05:14.60,0:05:17.00,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:05:17.09,0:05:18.82,Default,,0,0,0,,YOU--HA HA.
+Dialogue: 0,0:05:18.91,0:05:20.06,Default,,0,0,0,,HA HA HA.
+Dialogue: 0,0:05:20.16,0:05:24.60,Default,,0,0,0,,OH, LODGE MEMBER.
+Dialogue: 0,0:05:24.70,0:05:25.53,Default,,0,0,0,,&gt;&gt; WELL, THANKS FOR THE LIFT,
+Dialogue: 0,0:05:25.63,0:05:26.40,Default,,0,0,0,,JAKE.
+Dialogue: 0,0:05:26.49,0:05:27.83,Default,,0,0,0,,SEE YOU AT SCHOOL TOMORROW.
+Dialogue: 0,0:05:27.93,0:05:29.24,Default,,0,0,0,,&gt;&gt; WHO NEEDS SCHOOL?
+Dialogue: 0,0:05:29.34,0:05:31.03,Default,,0,0,0,,I'VE GOT A MUSTACHE TO TEACH ME
+Dialogue: 0,0:05:31.13,0:05:32.41,Default,,0,0,0,,EVERYTHING I NEED TO KNOW.
+Dialogue: 0,0:05:32.50,0:05:33.27,Default,,0,0,0,,&gt;&gt; WHAT?
+Dialogue: 0,0:05:33.36,0:05:34.58,Default,,0,0,0,,&gt;&gt; I'M MATURE NOW, ADAM.
+Dialogue: 0,0:05:34.67,0:05:36.27,Default,,0,0,0,,MY MUSTACHE SAYS SO.
+Dialogue: 0,0:05:36.37,0:05:37.36,Default,,0,0,0,,&gt;&gt; YOUR MUSTACHE IS TALKING TO
+Dialogue: 0,0:05:37.46,0:05:38.36,Default,,0,0,0,,YOU NOW?
+Dialogue: 0,0:05:38.45,0:05:40.43,Default,,0,0,0,,&gt;&gt; TIME TO GROW UP AND TAKE ON
+Dialogue: 0,0:05:40.52,0:05:41.67,Default,,0,0,0,,THE WORLD!
+Dialogue: 0,0:05:41.77,0:05:43.53,Default,,0,0,0,,GET A SWEET JOB, MAYBE DO
+Dialogue: 0,0:05:43.62,0:05:44.71,Default,,0,0,0,,CONSTRUCTION OR WORK FOR THE
+Dialogue: 0,0:05:44.81,0:05:45.48,Default,,0,0,0,,CITY.
+Dialogue: 0,0:05:45.58,0:05:46.44,Default,,0,0,0,,I DON'T KNOW.
+Dialogue: 0,0:05:46.53,0:05:47.52,Default,,0,0,0,,I JUST NEED TO GO WHERE MY
+Dialogue: 0,0:05:47.62,0:05:51.07,Default,,0,0,0,,MUSTACHE LEADS.
+Dialogue: 0,0:05:51.17,0:05:54.11,Default,,0,0,0,,LATER DAYS, BRAH!
+Dialogue: 0,0:05:54.21,0:05:57.28,Default,,0,0,0,,[CAR HORN PLAYS "DIXIE"]
+Dialogue: 0,0:05:57.37,0:05:58.07,Default,,0,0,0,,&gt;&gt; HEY, ADAM, HAVE YOU SEEN
+Dialogue: 0,0:05:58.17,0:05:59.07,Default,,0,0,0,,JAKE?
+Dialogue: 0,0:05:59.16,0:06:00.66,Default,,0,0,0,,WE NEED MUSTACHE TIPS.
+Dialogue: 0,0:06:00.76,0:06:02.17,Default,,0,0,0,,&gt;&gt; JAKE DROPPED OUT OF SCHOOL.
+Dialogue: 0,0:06:02.26,0:06:02.93,Default,,0,0,0,,&gt;&gt; GASP.
+Dialogue: 0,0:06:03.03,0:06:03.93,Default,,0,0,0,,&gt;&gt; HE SAID HE HAD TO FOLLOW HIS
+Dialogue: 0,0:06:04.02,0:06:06.00,Default,,0,0,0,,MUSTACHE WHEREVER IT LEADS HIM.
+Dialogue: 0,0:06:06.10,0:06:07.57,Default,,0,0,0,,I'M SURE HE'LL COME BACK.
+Dialogue: 0,0:06:07.67,0:06:09.43,Default,,0,0,0,,HE'S JUST GOING THROUGH A PHASE.
+Dialogue: 0,0:06:09.52,0:06:11.22,Default,,0,0,0,,&gt;&gt; DON'T BE SO SURE OF THAT.
+Dialogue: 0,0:06:11.31,0:06:12.69,Default,,0,0,0,,&gt;&gt; A MUSTACHE IS A POWERFUL
+Dialogue: 0,0:06:12.78,0:06:13.55,Default,,0,0,0,,MUSE.
+Dialogue: 0,0:06:13.64,0:06:15.02,Default,,0,0,0,,AS AN EXAMPLE, ALLOW ME TO CITE
+Dialogue: 0,0:06:15.11,0:06:16.97,Default,,0,0,0,,THE SAD SORDID TALE OF TOM E.
+Dialogue: 0,0:06:17.06,0:06:19.40,Default,,0,0,0,,TAMARIN--A.K.A. THE MUSTACHE
+Dialogue: 0,0:06:19.49,0:06:20.51,Default,,0,0,0,,MASTER.
+Dialogue: 0,0:06:20.61,0:06:21.51,Default,,0,0,0,,&gt;&gt; WHO?
+Dialogue: 0,0:06:21.60,0:06:23.10,Default,,0,0,0,,&gt;&gt; EXACTLY.
+Dialogue: 0,0:06:23.20,0:06:24.93,Default,,0,0,0,,&gt;&gt; TOM E. TAMARIN SPROUTED A
+Dialogue: 0,0:06:25.02,0:06:26.46,Default,,0,0,0,,FULL MUSTACHE IN THE SIXTH
+Dialogue: 0,0:06:26.56,0:06:27.68,Default,,0,0,0,,GRADE.
+Dialogue: 0,0:06:27.77,0:06:29.43,Default,,0,0,0,,HE LEFT SCHOOL THE NEXT DAY TO
+Dialogue: 0,0:06:29.53,0:06:30.75,Default,,0,0,0,,FOLLOW HIS MUSTACHE.
+Dialogue: 0,0:06:30.84,0:06:32.95,Default,,0,0,0,,DO YOU KNOW WHERE HE IS NOW?
+Dialogue: 0,0:06:33.05,0:06:35.22,Default,,0,0,0,,&gt;&gt; JUST ONE MORE CUT.
+Dialogue: 0,0:06:35.32,0:06:36.34,Default,,0,0,0,,THERE.
+Dialogue: 0,0:06:36.44,0:06:37.24,Default,,0,0,0,,HURRY, NURSE.
+Dialogue: 0,0:06:37.33,0:06:40.14,Default,,0,0,0,,&gt;&gt; YES, DOCTOR.
+Dialogue: 0,0:06:40.24,0:06:43.02,Default,,0,0,0,,&gt;&gt; AH, MUCH BETTER.
+Dialogue: 0,0:06:43.12,0:06:45.36,Default,,0,0,0,,&gt;&gt; ANOTHER LIFE SAVED.
+Dialogue: 0,0:06:45.45,0:06:47.37,Default,,0,0,0,,YOU'RE A HERO, DR. TAMARIN.
+Dialogue: 0,0:06:47.47,0:06:49.13,Default,,0,0,0,,&gt;&gt; WATCH THE MUSTACHE, SWEETIE.
+Dialogue: 0,0:06:49.22,0:06:50.56,Default,,0,0,0,,&gt;&gt; THAT'S TOM E. TAMARIN?
+Dialogue: 0,0:06:50.66,0:06:51.78,Default,,0,0,0,,WHAT'S GOING ON?
+Dialogue: 0,0:06:51.88,0:06:53.10,Default,,0,0,0,,&gt;&gt; FOLLOW ME, ADAM.
+Dialogue: 0,0:06:53.19,0:06:55.21,Default,,0,0,0,,THE ANSWERS AWAIT YOU BELOW.
+Dialogue: 0,0:06:55.30,0:06:56.29,Default,,0,0,0,,&gt;&gt; UH, LISTEN, BABY, GO WAIT IN
+Dialogue: 0,0:06:56.38,0:06:57.76,Default,,0,0,0,,THE CAR, OK?
+Dialogue: 0,0:06:57.85,0:06:58.71,Default,,0,0,0,,HEY, BOYS.
+Dialogue: 0,0:06:58.81,0:07:00.41,Default,,0,0,0,,WHAT CAN I DO YOU FOR?
+Dialogue: 0,0:07:00.51,0:07:02.20,Default,,0,0,0,,&gt;&gt; SO, WHEN DID THIS GUY LEAVE
+Dialogue: 0,0:07:02.30,0:07:03.10,Default,,0,0,0,,SCHOOL?
+Dialogue: 0,0:07:03.19,0:07:05.36,Default,,0,0,0,,&gt;&gt; LIKE, TWO YEARS AGO, DUDE.
+Dialogue: 0,0:07:05.46,0:07:07.03,Default,,0,0,0,,&gt;&gt; AND HE'S ALREADY A DOCTOR?
+Dialogue: 0,0:07:07.13,0:07:08.92,Default,,0,0,0,,&gt;&gt; LISTEN, GUYS, FOLLOWING MY
+Dialogue: 0,0:07:09.01,0:07:10.45,Default,,0,0,0,,MUSTACHE WAS THE BEST THING I
+Dialogue: 0,0:07:10.55,0:07:11.64,Default,,0,0,0,,EVER DID.
+Dialogue: 0,0:07:11.73,0:07:12.88,Default,,0,0,0,,I MEAN, LOOK AT ME.
+Dialogue: 0,0:07:12.98,0:07:14.64,Default,,0,0,0,,GOT A REAL SWEET JOB, WORK ALL
+Dialogue: 0,0:07:14.73,0:07:16.04,Default,,0,0,0,,DAY AND ALL NIGHT.
+Dialogue: 0,0:07:16.14,0:07:17.64,Default,,0,0,0,,WEEKENDS AND HOLIDAYS, TOO.
+Dialogue: 0,0:07:17.74,0:07:19.53,Default,,0,0,0,,ALWAYS ON CALL TO SAVE PEOPLE'S
+Dialogue: 0,0:07:19.62,0:07:20.58,Default,,0,0,0,,LIVES.
+Dialogue: 0,0:07:20.68,0:07:22.28,Default,,0,0,0,,THANKS TO MY MUSTACHE, ALL MY
+Dialogue: 0,0:07:22.37,0:07:24.61,Default,,0,0,0,,WILDEST DREAMS CAME TRUE.
+Dialogue: 0,0:07:24.71,0:07:26.53,Default,,0,0,0,,&gt;&gt; WELL, MAYBE IT'S OK FOR JAKE
+Dialogue: 0,0:07:26.63,0:07:28.13,Default,,0,0,0,,TO FOLLOW HIS MUSTACHE.
+Dialogue: 0,0:07:28.22,0:07:30.91,Default,,0,0,0,,&gt;&gt; OK TO FOLLOW HIS MUSTACHE?
+Dialogue: 0,0:07:31.01,0:07:33.09,Default,,0,0,0,,NO, IT IS NOT OK.
+Dialogue: 0,0:07:33.18,0:07:35.03,Default,,0,0,0,,&gt;&gt; WAIT, YOU JUST SAID YOU WERE
+Dialogue: 0,0:07:35.13,0:07:36.03,Default,,0,0,0,,SO HAPPY.
+Dialogue: 0,0:07:36.12,0:07:38.10,Default,,0,0,0,,&gt;&gt; NOBODY UNDERSTANDS SARCASM
+Dialogue: 0,0:07:38.20,0:07:40.15,Default,,0,0,0,,FROM A MONKEY WITH A MUSTACHE.
+Dialogue: 0,0:07:40.24,0:07:41.65,Default,,0,0,0,,ANYWAY, YOUR FRIEND IS IN
+Dialogue: 0,0:07:41.75,0:07:42.39,Default,,0,0,0,,TROUBLE.
+Dialogue: 0,0:07:42.48,0:07:43.76,Default,,0,0,0,,YOU DO NOT WANT HIM TO LIVE THIS
+Dialogue: 0,0:07:43.86,0:07:44.50,Default,,0,0,0,,LIFE.
+Dialogue: 0,0:07:44.59,0:07:45.49,Default,,0,0,0,,&gt;&gt; BUT YOU'RE A SUCCESSFUL
+Dialogue: 0,0:07:45.58,0:07:46.38,Default,,0,0,0,,DOCTOR.
+Dialogue: 0,0:07:46.48,0:07:49.29,Default,,0,0,0,,&gt;&gt; I'M ALSO 13 YEARS OLD, AND
+Dialogue: 0,0:07:49.39,0:07:50.38,Default,,0,0,0,,I'M A MONKEY!
+Dialogue: 0,0:07:50.47,0:07:52.20,Default,,0,0,0,,THE STRESS, THE PRESSURE.
+Dialogue: 0,0:07:52.30,0:07:54.83,Default,,0,0,0,,ALL BECAUSE OF MY MUSTACHE.
+Dialogue: 0,0:07:54.92,0:07:56.07,Default,,0,0,0,,IT ISN'T RIGHT.
+Dialogue: 0,0:07:56.17,0:07:57.83,Default,,0,0,0,,SAVE YOUR FRIEND BEFORE IT'S TOO
+Dialogue: 0,0:07:57.92,0:07:59.17,Default,,0,0,0,,LATE.
+Dialogue: 0,0:07:59.26,0:08:00.60,Default,,0,0,0,,&gt;&gt; BUT WHAT CAN WE DO?
+Dialogue: 0,0:08:00.70,0:08:03.07,Default,,0,0,0,,&gt;&gt; TO SAVE HIM, YOU MUST SHAVE
+Dialogue: 0,0:08:03.17,0:08:04.67,Default,,0,0,0,,HIM.
+Dialogue: 0,0:08:04.76,0:08:05.65,Default,,0,0,0,,&gt;&gt; THERE'S NO WAY.
+Dialogue: 0,0:08:05.76,0:08:06.50,Default,,0,0,0,,JAKE'S REALLY GOOD WITH
+Dialogue: 0,0:08:06.59,0:08:07.58,Default,,0,0,0,,NUN-CHUCKS.
+Dialogue: 0,0:08:07.67,0:08:08.79,Default,,0,0,0,,&gt;&gt; OF COURSE.
+Dialogue: 0,0:08:08.89,0:08:10.59,Default,,0,0,0,,IT COMES WITH THE MUSTACHE.
+Dialogue: 0,0:08:10.68,0:08:11.90,Default,,0,0,0,,NATURE'S BRILLIANT DEFENSE
+Dialogue: 0,0:08:11.99,0:08:12.89,Default,,0,0,0,,MECHANISM.
+Dialogue: 0,0:08:12.98,0:08:14.64,Default,,0,0,0,,BUT THERE IS A CHINK IN THE
+Dialogue: 0,0:08:14.74,0:08:15.83,Default,,0,0,0,,MUSTACHE ARMOR.
+Dialogue: 0,0:08:15.92,0:08:17.20,Default,,0,0,0,,LISTEN CLOSELY.
+Dialogue: 0,0:08:17.29,0:08:19.78,Default,,0,0,0,,[WHISPERING]
+Dialogue: 0,0:08:19.89,0:08:21.97,Default,,0,0,0,,&gt;&gt; HA HA HA HA.
+Dialogue: 0,0:08:22.06,0:08:22.80,Default,,0,0,0,,&gt;&gt; DON'T LAUGH!
+Dialogue: 0,0:08:22.89,0:08:24.17,Default,,0,0,0,,I CAN GET IN A LOT OF TROUBLE
+Dialogue: 0,0:08:24.26,0:08:25.67,Default,,0,0,0,,DOWN AT THE LODGE FOR REVEALING
+Dialogue: 0,0:08:25.77,0:08:27.50,Default,,0,0,0,,MUSTACHE CODE.
+Dialogue: 0,0:08:27.59,0:08:29.19,Default,,0,0,0,,&gt;&gt; IT'S JUST, YOUR MUSTACHE
+Dialogue: 0,0:08:29.28,0:08:31.58,Default,,0,0,0,,TICKLES.
+Dialogue: 0,0:08:31.68,0:08:32.99,Default,,0,0,0,,&gt;&gt; HAH-CHOO.
+Dialogue: 0,0:08:33.09,0:08:34.69,Default,,0,0,0,,CHOP SUEY.
+Dialogue: 0,0:08:34.78,0:08:36.44,Default,,0,0,0,,&gt;&gt; HOW ARE THOSE MUSTACHE DREAMS
+Dialogue: 0,0:08:36.54,0:08:37.69,Default,,0,0,0,,COMING ALONG?
+Dialogue: 0,0:08:37.79,0:08:39.20,Default,,0,0,0,,&gt;&gt; WELL, YOU KNOW, JUST FUELING
+Dialogue: 0,0:08:39.29,0:08:40.70,Default,,0,0,0,,UP AND GETTING STRONG FOR THE
+Dialogue: 0,0:08:40.79,0:08:42.07,Default,,0,0,0,,WORKING WORLD.
+Dialogue: 0,0:08:42.17,0:08:43.00,Default,,0,0,0,,&gt;&gt; ARE YOU SURE YOU DON'T WANT
+Dialogue: 0,0:08:43.09,0:08:44.14,Default,,0,0,0,,TO SHAVE THAT MUSTACHE AND COME
+Dialogue: 0,0:08:44.24,0:08:45.27,Default,,0,0,0,,BACK TO SCHOOL?
+Dialogue: 0,0:08:45.36,0:08:46.96,Default,,0,0,0,,&gt;&gt; NOT A CHANCE.
+Dialogue: 0,0:08:47.06,0:08:49.14,Default,,0,0,0,,&gt;&gt; WELL, HOW ABOUT I SHAVE IT
+Dialogue: 0,0:08:49.23,0:08:50.38,Default,,0,0,0,,OFF FOR YOU?
+Dialogue: 0,0:08:50.48,0:08:51.12,Default,,0,0,0,,&gt;&gt; HA!
+Dialogue: 0,0:08:51.21,0:08:52.55,Default,,0,0,0,,YOU'LL HAVE TO GET THROUGH THESE
+Dialogue: 0,0:08:52.65,0:08:56.26,Default,,0,0,0,,NUN-CHUCKS FIRST.
+Dialogue: 0,0:08:56.36,0:08:57.58,Default,,0,0,0,,&gt;&gt; OF COURSE, YOU COULDN'T USE
+Dialogue: 0,0:08:57.67,0:08:59.24,Default,,0,0,0,,THE NUN-CHUCKS ON ME IF I WERE
+Dialogue: 0,0:08:59.33,0:09:01.28,Default,,0,0,0,,TO SAY SOMETHING LIKE, OH...
+Dialogue: 0,0:09:01.38,0:09:04.35,Default,,0,0,0,,I DON'T KNOW, FISTICUFFS?
+Dialogue: 0,0:09:04.45,0:09:05.57,Default,,0,0,0,,&gt;&gt; [GASPS]
+Dialogue: 0,0:09:05.66,0:09:07.99,Default,,0,0,0,,HOW DO YOU KNOW MUSTACHE CODE?
+Dialogue: 0,0:09:08.09,0:09:09.85,Default,,0,0,0,,&gt;&gt; I JUST DO, AND MUSTACHE CODE
+Dialogue: 0,0:09:09.95,0:09:10.75,Default,,0,0,0,,DICTATES YOU CAN'T USE
+Dialogue: 0,0:09:10.84,0:09:12.06,Default,,0,0,0,,NUN-CHUCKS ON ANYONE WHO CALLS
+Dialogue: 0,0:09:12.15,0:09:13.62,Default,,0,0,0,,OUT "FISTICUFFS."
+Dialogue: 0,0:09:13.72,0:09:15.67,Default,,0,0,0,,SO, PUT UP YOUR DUKES.
+Dialogue: 0,0:09:15.77,0:09:17.05,Default,,0,0,0,,&gt;&gt; FINE, LET'S GO.
+Dialogue: 0,0:09:17.14,0:09:18.55,Default,,0,0,0,,FISTICUFFS.
+Dialogue: 0,0:09:18.64,0:09:22.96,Default,,0,0,0,,&gt;&gt; ANY TIME YOU'RE READY, PAL.
+Dialogue: 0,0:09:28.10,0:09:32.64,Default,,0,0,0,,[PANTING]
+Dialogue: 0,0:09:32.74,0:09:33.32,Default,,0,0,0,,HEY, JAKE?
+Dialogue: 0,0:09:33.41,0:09:34.50,Default,,0,0,0,,&gt;&gt; YEAH, BUDDY?
+Dialogue: 0,0:09:34.59,0:09:36.16,Default,,0,0,0,,&gt;&gt; DOES MUSTACHE CODE EXPLAIN
+Dialogue: 0,0:09:36.26,0:09:38.05,Default,,0,0,0,,WHAT TO DO AFTER YOU STRIKE THE
+Dialogue: 0,0:09:38.14,0:09:40.22,Default,,0,0,0,,FISTICUFFS POSE?
+Dialogue: 0,0:09:40.32,0:09:41.79,Default,,0,0,0,,&gt;&gt; I DON'T THINK SO.
+Dialogue: 0,0:09:41.88,0:09:43.64,Default,,0,0,0,,&gt;&gt; YOU WANT TO TAKE 10?
+Dialogue: 0,0:09:43.74,0:09:44.64,Default,,0,0,0,,&gt;&gt; SURE.
+Dialogue: 0,0:09:44.73,0:09:46.78,Default,,0,0,0,,I'M SWEATING UP A STORM HERE.
+Dialogue: 0,0:09:46.87,0:09:49.40,Default,,0,0,0,,&gt;&gt; JAKE, YOUR MUSTACHE.
+Dialogue: 0,0:09:49.49,0:09:50.67,Default,,0,0,0,,&gt;&gt; YEAH, IT'S IMPRESSIVE, I
+Dialogue: 0,0:09:50.77,0:09:51.54,Default,,0,0,0,,KNOW.
+Dialogue: 0,0:09:51.63,0:09:53.20,Default,,0,0,0,,&gt;&gt; NO, I-IT CAME OFF IN YOUR
+Dialogue: 0,0:09:53.29,0:09:54.73,Default,,0,0,0,,HAND.
+Dialogue: 0,0:09:54.83,0:09:56.30,Default,,0,0,0,,&gt;&gt; AAGH!
+Dialogue: 0,0:09:56.40,0:09:57.74,Default,,0,0,0,,IT CAN'T BE.
+Dialogue: 0,0:09:57.83,0:10:00.55,Default,,0,0,0,,MY BEAUTIFUL MUSTACHE.
+Dialogue: 0,0:10:00.65,0:10:01.08,Default,,0,0,0,,NO!
+Dialogue: 0,0:10:06.95,0:10:09.25,Default,,0,0,0,,&gt;&gt; [YAWNS]
+Dialogue: 0,0:10:09.34,0:10:11.93,Default,,0,0,0,,&gt;&gt; UH, JAKE, I THINK YOUR
+Dialogue: 0,0:10:12.03,0:10:15.51,Default,,0,0,0,,MUSTACHE IS A CATERPILLAR!
+Dialogue: 0,0:10:15.61,0:10:16.70,Default,,0,0,0,,&gt;&gt; AAGH!
+Dialogue: 0,0:10:16.79,0:10:17.46,Default,,0,0,0,,GET IT AWAY FROM ME!
+Dialogue: 0,0:10:17.56,0:10:18.49,Default,,0,0,0,,GET IT AWAY FROM ME!
+Dialogue: 0,0:10:18.58,0:10:19.60,Default,,0,0,0,,&gt;&gt; WELL, I DON'T WANT IT!
+Dialogue: 0,0:10:19.70,0:10:21.71,Default,,0,0,0,,&gt;&gt; NO, YOU CAN HAVE IT!
+Dialogue: 0,0:10:21.81,0:10:23.60,Default,,0,0,0,,&gt;&gt; THAT'S SO DISGUSTING!
+Dialogue: 0,0:10:23.70,0:10:24.60,Default,,0,0,0,,&gt;&gt; TELL ME ABOUT IT!
+Dialogue: 0,0:10:24.69,0:10:26.58,Default,,0,0,0,,IT WAS LIVING ON MY LIP!
+Dialogue: 0,0:10:26.67,0:10:27.98,Default,,0,0,0,,&gt;&gt; HEY, ADAM.
+Dialogue: 0,0:10:28.08,0:10:31.25,Default,,0,0,0,,NICE MUSTACHE.
+Dialogue: 0,0:10:31.34,0:10:32.46,Default,,0,0,0,,&gt;&gt; WOW.
+Dialogue: 0,0:10:32.55,0:10:34.28,Default,,0,0,0,,IS THAT YOUR CAR?
+Dialogue: 0,0:10:34.37,0:10:37.73,Default,,0,0,0,,&gt;&gt; IT IS NOW, BABY.
+Dialogue: 0,0:10:37.83,0:10:39.33,Default,,0,0,0,,&gt;&gt; WOW, WAS I THAT CREEPY WITH A
+Dialogue: 0,0:10:39.42,0:10:40.61,Default,,0,0,0,,MUSTACHE?
+Dialogue: 0,0:10:40.70,0:10:42.55,Default,,0,0,0,,&gt;&gt; COMB KEEPER, GO GET THIS FINE
+Dialogue: 0,0:10:42.65,0:10:43.83,Default,,0,0,0,,LADY AND ME A COUPLE OF
+Dialogue: 0,0:10:43.93,0:10:45.08,Default,,0,0,0,,SLUSHIES.
+Dialogue: 0,0:10:45.18,0:10:46.52,Default,,0,0,0,,AND, UH, I'LL TAKE THOSE
+Dialogue: 0,0:10:46.62,0:10:47.77,Default,,0,0,0,,NUN-CHUCKS.
+Dialogue: 0,0:10:47.86,0:10:49.52,Default,,0,0,0,,OK, KERRY.
+Dialogue: 0,0:10:49.62,0:10:51.92,Default,,0,0,0,,PREPARE TO BE IMPRESSED.
+Dialogue: 0,0:10:52.02,0:10:54.48,Default,,0,0,0,,HOO-AH.
+Dialogue: 0,0:10:54.58,0:10:56.98,Default,,0,0,0,,HI-YAH.
+Dialogue: 0,0:10:57.07,0:11:01.29,Default,,0,0,0,,[GULP]
+Dialogue: 0,0:11:01.39,0:11:02.25,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:02.35,0:11:03.60,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:03.69,0:11:04.91,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:05.00,0:11:06.25,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:06.34,0:11:07.30,Default,,0,0,0,,--www.ncicap.org--]

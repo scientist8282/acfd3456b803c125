@@ -1,0 +1,8 @@
+Video URL:
+https://scientist8282.github.io/player/?list=https://raw.githubusercontent.com/scientist8282/acfd3456b803c125/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://scientist8282.github.io/player/?list=https://raw.githubusercontent.com/scientist8282/acfd3456b803c125/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/bf34a887d2e7d83574925145fd8db289.ass
